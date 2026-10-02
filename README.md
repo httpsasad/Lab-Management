@@ -1,5 +1,6 @@
 # 🧪 MedLab — Laboratory Information System (LIS) Dashboard
 
+
 A complete, single-page **Medical Laboratory Information System dashboard** built entirely with vanilla HTML, CSS, and JavaScript. It simulates a real hospital lab's daily workflow — from sample collection to test results, imaging, reports, and critical alerts — all in a clean, dark-themed UI with live charts.
 
 No backend, no database, no build tools — just open `index.html` and the whole lab is in front of you.
