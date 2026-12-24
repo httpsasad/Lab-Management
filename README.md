@@ -5,6 +5,16 @@ A complete, single-page **Medical Laboratory Information System dashboard** buil
 
 No backend, no database, no build tools — just open `index.html` and the whole lab is in front of you.
 
+## Screenshots
+
+> Running locally with built-in demo data.
+
+![MedLab overview dashboard with department charts](screenshots/01-overview-dashboard.png)
+![Patient summary and active test orders](screenshots/02-patients.png)
+![Test results with reference ranges and flags](screenshots/03-test-results.png)
+![Imaging viewer and imaging queue](screenshots/04-imaging.png)
+![Lab report with critical values flagged](screenshots/05-reports.png)
+
 ---
 
 ## 📑 Table of Contents
